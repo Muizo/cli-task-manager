@@ -1,5 +1,5 @@
-/*Create a Task Object 
-and Access Object Properties*/
+/*Create a Task Object and Access Object Properties*/
+
 const task = {
     id: 1,
     title: "Study JavaScript",
@@ -20,4 +20,38 @@ task.completed = true;
 
 //Display task
 console.log(task);
+
+/*Multiple Tasks*/
+
+const tasks = [
+    {
+        id: 1,
+        title: "Studying JavaScript",
+        completed:false
+    },
+    {
+        id: 2,
+        title: "Practice function",
+        completed:true
+    },
+    {
+        id: 3,
+        title: "Doing household chores",
+        completed:true
+    }
+]
+
+//Display tasks
+console.log(tasks);
+
+//Print title of first task
+console.log(tasks[0].title);
+
+//Print title of third task
+console.log(tasks[2].title);
+
+//Print number of tasks in the Array
+console.log(tasks.length);
+
+
 
