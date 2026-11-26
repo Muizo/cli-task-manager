@@ -53,5 +53,19 @@ console.log(tasks[2].title);
 //Print number of tasks in the Array
 console.log(tasks.length);
 
+//Create addTask() function
+function addTask(title){
+    const task = {
+        id: tasks.length + 1,
+        title: title,
+        completed: false
+    };
 
+    //Add new task to the Array
+    tasks.push(task)
+}
 
+addTask("Practice Coding");
+addTask("Build a Task Project");
+
+console.log(tasks);
