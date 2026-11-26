@@ -69,3 +69,14 @@ addTask("Practice Coding");
 addTask("Build a Task Project");
 
 console.log(tasks);
+
+//Create listTask() function
+function listTask(array) {
+    array.forEach(function (value){
+       console.log(value.id); 
+       console.log(value.title); 
+       console.log(value.completed);
+    });
+}
+
+listTask(tasks);
