@@ -53,7 +53,7 @@ console.log(tasks[2].title);
 //Print number of tasks in the Array
 console.log(tasks.length);
 
-//Create addTask() function
+//Create function to add new Task
 function addTask(title){
     const task = {
         id: tasks.length + 1,
@@ -70,7 +70,7 @@ addTask("Build a Task Project");
 
 console.log(tasks);
 
-//Create listTask() function
+//Create function to list all Tasks
 function listTask(array) {
     array.forEach(function (value){
        console.log(value.id); 
@@ -79,4 +79,22 @@ function listTask(array) {
     });
 }
 
+listTask(tasks);
+
+//Create a function to mark a task completed
+function completeTask(id) {
+    const task = tasks.find(function(value) {
+        return value.id === id;
+    })
+
+    //Check whether a task exist
+    if(task) {
+        task.completed = true;
+        console.log(task.title + " has been completed!");
+    } else{
+        console.log("Task not found");
+    }
+}
+
+completeTask(1);
 listTask(tasks);
