@@ -97,4 +97,20 @@ function completeTask(id) {
 }
 
 completeTask(1);
-listTask(tasks);
+
+//Create a function that deletes task
+function deleteTask(id) {
+    const task = tasks.findIndex(function(value) {
+        return value.id === id;
+    })
+   
+    if(task) {
+        const title = tasks[task].title;
+        tasks.splice(task, 1);
+        console.log(title + " has been removed");
+    } else {
+        console.log("task not found");
+    }
+}
+
+deleteTask(1);
