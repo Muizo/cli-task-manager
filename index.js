@@ -104,7 +104,8 @@ function deleteTask(id) {
         return value.id === id;
     })
    
-    if(task) {
+    //Check whether a task exist
+    if(task !== -1) {
         const title = tasks[task].title;
         tasks.splice(task, 1);
         console.log(title + " has been removed");
@@ -114,3 +115,25 @@ function deleteTask(id) {
 }
 
 deleteTask(1);
+
+//Create a function to search Task
+function searchTaskTitle(title) {
+    const task = tasks.filter(function(value) {
+        return value.title.toLowerCase().includes(title.toLowerCase());
+    })
+
+     //Check whether a task exist
+    if(task.length > 0) {
+        console.log("Tasks found:");
+
+        task.forEach(function(value){
+            console.log(value.id);
+            console.log(value.title);
+            console.log(value.completed);
+        })
+    } else {
+        console.log("Task not found");
+    }
+}
+
+searchTaskTitle("practice");
