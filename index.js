@@ -1,5 +1,6 @@
-/*Create a Task Object and Access Object Properties*/
+const fs = require("fs");
 
+/*Create a Task Object and Access Object Properties*/
 const task = {
     id: 1,
     title: "Study JavaScript",
@@ -137,3 +138,27 @@ function searchTaskTitle(title) {
 }
 
 searchTaskTitle("practice");
+
+//Create function to save and load task
+
+function saveTasks() {
+    fs.writeFileSync("tasks.json", JSON.stringify(tasks));
+    console.log("Task saved successfully");
+}
+
+saveTasks();
+
+function loadTasks() {
+    if(fs.existsSync("tasks.json")) {
+        const data = fs.readFileSync("tasks.json", "utf8");
+        const savedTasks = JSON.parse(data);
+
+        tasks.splice(0, tasks.length, ...savedTasks);
+
+        console.log("Task loaded successfully!");
+    } else {
+        console.log("No saved task found.");
+    }
+}
+
+loadTasks();
