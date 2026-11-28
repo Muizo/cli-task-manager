@@ -17,7 +17,12 @@ A command-line application built with Javascript to help user manage their daily
 - Git
 - GitHub
 
-## How to run   
+## How to run 
+1.) Clone this repository: https://github.com/Muizo/cli-task-manager.git
+
+2.) Navigate into the project directory: cd cli-task-manager
+
+3.) Run the application using Node.js: node index.js
 
 ## What I learned 
 - Creating and manipulating JavaScript objects.
