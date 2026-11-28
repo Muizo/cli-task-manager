@@ -140,7 +140,6 @@ function searchTaskTitle(title) {
 searchTaskTitle("practice");
 
 //Create function to save and load task
-
 function saveTasks() {
     fs.writeFileSync("tasks.json", JSON.stringify(tasks));
     console.log("Task saved successfully");
